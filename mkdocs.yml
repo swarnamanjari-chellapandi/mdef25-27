@@ -11,6 +11,7 @@ repo_url: 'https://github.com/swarnamanjari-chellapandi/mdef25-27.git'
 nav:
   - Home: index.md
   - Who I am: about/me.md
+  - MDEF fest: term1/mdeffest.md
   - let's keep walking :
       - spotting signals:
           - AoWS: term1/aows.md
